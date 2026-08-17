@@ -1,4 +1,5 @@
 import { prepareArgs } from './scriptTool.js';
+import { test, describe, expect } from '@jest/globals';
 
 describe('scriptTool', () => {
     test('converts boolean and string properties into CLI arguments', () => {

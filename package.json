@@ -49,8 +49,10 @@
         "url": "https://github.com/arpadroid/tools-node/issues"
     },
     "homepage": "https://github.com/arpadroid/tools-node#readme",
+    "peerDependencies": {
+        "@arpadroid/logger": "file:../logger"
+    },
     "dependencies": {
-        "@arpadroid/logger": "file:../logger",
         "yargs": "^18.0.0"
     },
     "devDependencies": {

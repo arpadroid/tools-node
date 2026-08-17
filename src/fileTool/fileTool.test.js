@@ -1,4 +1,5 @@
 import { findLocation } from './fileTool.js';
+import { describe, test, expect } from '@jest/globals';
 
 describe('findLocation', () => {
     test('returns the first existing path from the list', () => {
