@@ -22,14 +22,16 @@
         "npm": ">=10.0.0"
     },
     "scripts": {
-        "clean:install": "npm run clean && npm install",
-        "clean": "rm -rf ./dist ./node_modules package-lock.json",
-        "lint": "eslint src/**/*.{js,mjs}",
-        "prepublishOnly": "npm run test && npm run lint && npm run build",
-        "test:coverage": "npm run test -- --coverage",
-        "test:watch": "npm run test -- --watch",
-        "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
-        "build": "tsc"
+        "build": "arpadroid-build --minify",
+        "test": "arpadroid-test --jest",
+        "test:watch": "npm test -- --watch",
+        "t": "npm test -- --slim",
+        "t:w": "npm test -- --watch",
+        "test:coverage": "npm test -- --coverage",
+        "build:types": "tsc --declaration --emitDeclarationOnly --outDir dist",
+        "clean": "arpadroid-clean",
+        "check:types": "arpadroid-check-types",
+        "initialize": "arpadroid-initialize"
     },
     "repository": {
         "type": "git",
@@ -48,24 +50,12 @@
     },
     "homepage": "https://github.com/arpadroid/tools-node#readme",
     "dependencies": {
-        "http": "^0.0.1-security"
-    },
-    "peerDependencies": {
-        "@arpadroid/logger": "file:../logger"
+        "@arpadroid/logger": "file:../logger",
+        "yargs": "^18.0.0"
     },
     "devDependencies": {
-        "@arpadroid/logger": "file:../logger",
-        "@babel/preset-env": "^7.29.2",
-        "@eslint/js": "^10.0.1",
-        "@jest/globals": "^30.2.0",
-        "@types/jest": "^30.0.0",
-        "@types/node": "^25.5.0",
-        "babel-jest": "^30.2.0",
-        "babel-plugin-transform-import-meta": "^2.3.3",
-        "eslint": "^10.0.3",
-        "globals": "^17.4.0",
-        "jest": "^30.3.0",
-        "prettier": "^3.8.1",
-        "typescript": "^5.9.3"
+        "@arpadroid/module": "file:../module",
+        "@babel/preset-env": "^8.0.2",
+        "typescript": "^7.0.2"
     }
 }
