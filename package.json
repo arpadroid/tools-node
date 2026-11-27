@@ -53,11 +53,11 @@
         "@arpadroid/logger": "file:../logger"
     },
     "dependencies": {
-        "yargs": "^18.0.0"
+        "yargs": "^18.2.0"
     },
     "devDependencies": {
         "@arpadroid/module": "file:../module",
-        "@babel/preset-env": "^8.0.2",
+        "@babel/preset-env": "^8.0.7",
         "typescript": "^7.0.2"
     }
 }
