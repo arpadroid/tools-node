@@ -1,4 +1,3 @@
-/* eslint-disable sonarjs/no-ignored-exceptions */
 /**
  * @typedef {import('./serverTool.types.js').HTTPServerOptType } HTTPServerOptType
  */

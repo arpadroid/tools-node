@@ -1,22 +1,52 @@
 {
     "name": "@arpadroid/tools-node",
     "version": "0.0.1",
-    "description": "JavaScript utilities for NodeJS",
+    "description": "Focused Node.js utilities for filesystem, process, argument, JSON, and local server workflows.",
+    "type": "module",
+    "main": "./src/index.js",
+    "types": "./dist/@types/index.d.ts",
     "exports": {
         ".": {
             "types": "./dist/@types/index.d.ts",
             "import": "./src/index.js"
+        },
+        "./file": {
+            "types": "./dist/@types/fileTool/fileTool.d.ts",
+            "import": "./src/fileTool/fileTool.js"
+        },
+        "./json": {
+            "types": "./dist/@types/jsonTool/jsonTool.d.ts",
+            "import": "./src/jsonTool/jsonTool.js"
+        },
+        "./process": {
+            "types": "./dist/@types/processTool/processTool.d.ts",
+            "import": "./src/processTool/processTool.js"
+        },
+        "./script": {
+            "types": "./dist/@types/scriptTool/scriptTool.d.ts",
+            "import": "./src/scriptTool/scriptTool.js"
+        },
+        "./server": {
+            "types": "./dist/@types/serverTool/serverTool.d.ts",
+            "import": "./src/serverTool/serverTool.js"
         }
     },
-    "types": "./dist/@types/index.d.ts",
-    "type": "module",
     "files": [
-        "src/",
-        "scripts/",
+        "src/index.js",
+        "src/fileTool/fileTool.js",
+        "src/jsonTool/jsonTool.js",
+        "src/processTool/processTool.js",
+        "src/scriptTool/scriptTool.js",
+        "src/serverTool/serverTool.js",
+        "src/serverTool/serverTool.types.d.ts",
+        "src/types.d.ts",
+        "src/yargs.d.ts",
         "dist/",
         "README.md",
+        "CHANGELOG.md",
         "LICENSE"
     ],
+    "sideEffects": false,
     "engines": {
         "node": ">=20.19.0",
         "npm": ">=10.0.0"
@@ -29,9 +59,11 @@
         "t:w": "npm test -- --watch",
         "test:coverage": "npm test -- --coverage",
         "build:types": "tsc --declaration --emitDeclarationOnly --outDir dist",
-        "clean": "arpadroid-clean",
+        "clean": "node -e \"const fs=require('node:fs'); for (const path of ['dist', '.tmp', 'coverage', 'storybook-static', 'debug-storybook.log']) fs.rmSync(path, { recursive: true, force: true });\"",
         "check:types": "arpadroid-check-types",
-        "initialize": "arpadroid-initialize"
+        "lint": "arpadroid-lint",
+        "initialize": "arpadroid-initialize",
+        "prepublishOnly": "npm run build && npm run check:types && npm run lint && npm test -- --slim"
     },
     "repository": {
         "type": "git",
@@ -41,7 +73,9 @@
         "nodejs",
         "javascript",
         "utilities",
-        "tools"
+        "filesystem",
+        "process",
+        "server"
     ],
     "author": "Andres Vaquero / @arpadroid",
     "license": "MIT",
@@ -49,8 +83,8 @@
         "url": "https://github.com/arpadroid/tools-node/issues"
     },
     "homepage": "https://github.com/arpadroid/tools-node#readme",
-    "peerDependencies": {
-        "@arpadroid/logger": "file:../logger"
+    "publishConfig": {
+        "access": "public"
     },
     "dependencies": {
         "yargs": "^18.2.1"
