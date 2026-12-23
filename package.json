@@ -1,11 +1,12 @@
 {
     "name": "@arpadroid/tools-node",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "description": "Focused Node.js utilities for filesystem, process, argument, JSON, and local server workflows.",
     "type": "module",
     "main": "./src/index.js",
     "types": "./dist/@types/index.d.ts",
     "exports": {
+        "./arpadroid.config": "./src/arpadroid.config.js",
         ".": {
             "types": "./dist/@types/index.d.ts",
             "import": "./src/index.js"
@@ -32,6 +33,7 @@
         }
     },
     "files": [
+        "src/arpadroid.config.js",
         "src/index.js",
         "src/fileTool/fileTool.js",
         "src/jsonTool/jsonTool.js",
