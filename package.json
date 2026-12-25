@@ -1,6 +1,6 @@
 {
     "name": "@arpadroid/tools-node",
-    "version": "0.0.2",
+    "version": "1.1.0",
     "description": "Focused Node.js utilities for filesystem, process, argument, JSON, and local server workflows.",
     "type": "module",
     "main": "./src/index.js",
