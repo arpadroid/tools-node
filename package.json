@@ -95,5 +95,8 @@
         "@arpadroid/module": "file:../module",
         "@babel/preset-env": "^8.1.5",
         "typescript": "^7.1.2"
+    },
+    "allowScripts": {
+        "file:../../../module": true
     }
 }
