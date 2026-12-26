@@ -61,7 +61,7 @@
         "t:w": "npm test -- --watch",
         "test:coverage": "npm test -- --coverage",
         "build:types": "tsc --declaration --emitDeclarationOnly --outDir dist",
-        "clean": "node -e \"const fs=require('node:fs'); for (const path of ['dist', '.tmp', 'coverage', 'storybook-static', 'debug-storybook.log']) fs.rmSync(path, { recursive: true, force: true });\"",
+        "clean": "arpadroid-clean",
         "check:types": "arpadroid-check-types",
         "lint": "arpadroid-lint",
         "initialize": "arpadroid-initialize",
