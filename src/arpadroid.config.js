@@ -5,5 +5,6 @@ export default {
     buildManifest: false,
     buildI18n: false,
     buildTypes: true,
-    buildJs: false
+    buildJs: false,
+    deferTypesBuild: ['module']
 };
