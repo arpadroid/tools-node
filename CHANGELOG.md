@@ -5,6 +5,12 @@
 ### Changed
 
 - Synchronized the package and internal Arpadroid requirements with the coordinated `1.1.2` suite release.
+- Added project-local npm peer resolution and lifecycle script policies for the published `@arpadroid/module` toolchain.
+- Mirrored compatible Jest and jsdom dependency overrides so consumer installs remain vulnerability-free.
+
+### Fixed
+
+- Disabled recursive dependency builds so `tools-node` builds only its own bundle and declarations.
 
 ## 1.1.1 - 2026-12-30
 

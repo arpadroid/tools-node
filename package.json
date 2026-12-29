@@ -97,7 +97,29 @@
         "@babel/core": "^8.1.9",
         "typescript": "^7.1.2"
     },
+    "overrides": {
+        "@types/jsdom": "^30.0.0",
+        "jsdom": "^29.1.1",
+        "@jest/reporters": {
+            "glob": "^15.0.19"
+        },
+        "jest-config": {
+            "glob": "^15.0.19"
+        },
+        "jest-runtime": {
+            "glob": "^15.0.19"
+        },
+        "test-exclude": {
+            "glob": "^15.0.19",
+            "minimatch": "^11.0.8"
+        }
+    },
     "allowScripts": {
-        "@arpadroid/module@1.1.2": true
+        "@arpadroid/module@1.1.2": false,
+        "@parcel/watcher@2.6.0": true,
+        "esbuild@0.28.2": true,
+        "fsevents@2.3.3": true,
+        "jest-console-group-reporter@1.1.1": true,
+        "rs-module-lexer@2.9.0": true
     }
 }
