@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.3 - 2026-12-30
+
+### Changed
+
+- Synchronized every package version at `1.1.3`.
+- Replaced local development file references with registry-resolvable ranges: `@arpadroid/module` at `^1.1.2` and other internal packages at `^1.1.0`.
+
 ## 1.1.2 - 2026-12-30
 
 ### Changed
