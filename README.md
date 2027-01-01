@@ -4,9 +4,24 @@
 ![node version](https://img.shields.io/badge/node-%3E%3D20.19.0-lightyellow)
 ![npm version](https://img.shields.io/badge/npm-%3E%3D10.0.0-pink)
 
->**_Links:_** 📖 [API](#public-exports) | 📝 [Changelog](CHANGELOG.md) | 🤝 [Contributing](#contributing)
+> **_Links:_** 🌐 [Repository](https://github.com/arpadroid/tools-node) | 📝 [Changelog](CHANGELOG.md) | 🐛 [Issues](https://github.com/arpadroid/tools-node/issues) | 🤝 [Contributing](#contributing)
 
 > Focused Node.js utilities for filesystem, JSON, command argument, process, and local HTTP server workflows.
+
+<details class="toc">
+<summary><strong>📑 Table Of Contents</strong></summary>
+
+- [Features](#-features)
+- [Installation](#installation)
+- [Quick Start](#-quick-start)
+- [Public Exports](#-public-exports)
+- [Server Helpers](#-server-helpers)
+- [Arpadroid Ecosystem](#-arpadroid-ecosystem)
+- [Breaking Changes](#-breaking-changes)
+- [Contributing](#contributing)
+- [License](#-license)
+
+</details>
 
 ## ✨ Features
 
